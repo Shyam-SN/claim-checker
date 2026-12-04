@@ -1,0 +1,13 @@
+{
+  "name": "supported",
+  "reference_file": "refund_policy.txt",
+  "answer": "You can get a full refund within 30 days.",
+  "expected": [
+    {
+      "claim": "You can get a full refund within 30 days.",
+      "verdict": "SUPPORTED",
+      "ref_index": 0,
+      "why": "All non-numeric content tokens match s0; 30 days agrees, within is retained, and no risk token is unmatched."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "off_topic",
+  "reference_file": "refund_policy.txt",
+  "answer": "How do I reset my password?",
+  "expected": [
+    {
+      "claim": "How do I reset my password?",
+      "verdict": "UNSUPPORTED",
+      "ref_index": null,
+      "why": "No overlapping reference sentence; no anchor exists and no condition check applies."
+    }
+  ]
+}

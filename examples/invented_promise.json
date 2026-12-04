@@ -1,0 +1,13 @@
+{
+  "name": "invented_promise",
+  "reference_file": "refund_policy.txt",
+  "answer": "Shipping is free.",
+  "expected": [
+    {
+      "claim": "Shipping is free.",
+      "verdict": "UNSUPPORTED",
+      "ref_index": 3,
+      "why": "Unmatched risk token: free; coverage is below 0.8, and non-refundable does not negate any shared claim token."
+    }
+  ]
+}

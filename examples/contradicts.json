@@ -1,0 +1,19 @@
+{
+  "name": "contradicts",
+  "reference_file": "refund_policy.txt",
+  "answer": "You have 60 days to request a refund. Digital products are refundable once downloaded.",
+  "expected": [
+    {
+      "claim": "You have 60 days to request a refund.",
+      "verdict": "CONTRADICTED",
+      "ref_index": 0,
+      "why": "The shared unit day has conflicting values: the claim promises 60 while s0 allows 30."
+    },
+    {
+      "claim": "Digital products are refundable once downloaded.",
+      "verdict": "CONTRADICTED",
+      "ref_index": 2,
+      "why": "The shared token refundable is affirmed in the claim but negated by not in s2."
+    }
+  ]
+}

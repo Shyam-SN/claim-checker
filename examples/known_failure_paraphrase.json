@@ -1,0 +1,15 @@
+{
+  "name": "known_failure_paraphrase",
+  "reference_file": "refund_policy.txt",
+  "answer": "Refunds arrive in 5-7 business days.",
+  "expected": [
+    {
+      "claim": "Refunds arrive in 5-7 business days.",
+      "verdict": "SUPPORTED",
+      "ref_index": 1,
+      "why": "A human recognizes arrive/issued and in/within as paraphrases of the refund timing in s1."
+    }
+  ],
+  "known_failure": true,
+  "note": "Paraphrase (arrive/issued, in/within). Checker gives PARTIAL: coverage 0.75. The condition check is not reached because coverage already blocks support. Lexical overlap can't see synonyms."
+}

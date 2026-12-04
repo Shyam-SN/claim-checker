@@ -1,0 +1,19 @@
+{
+  "name": "near_number_collision",
+  "reference_file": "refund_policy.txt",
+  "answer": "You can get a full refund within 30 days. Refunds are issued within 5-7 business days.",
+  "expected": [
+    {
+      "claim": "You can get a full refund within 30 days.",
+      "verdict": "SUPPORTED",
+      "ref_index": 0,
+      "why": "s0 has full non-numeric coverage and agrees on 30 days; the 5-7 business days quantity in s1 must not trigger a guard."
+    },
+    {
+      "claim": "Refunds are issued within 5-7 business days.",
+      "verdict": "SUPPORTED",
+      "ref_index": 1,
+      "why": "s1 has full non-numeric coverage, its exact 5-7 business day range agrees, and within is retained; s0's numbers must not trigger a guard."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "mixed",
+  "reference_file": "refund_policy.txt",
+  "answer": "To start a refund, contact support with your order number. You can request a full refund. Contact support with your order number to start a refund and get a bonus.",
+  "expected": [
+    {
+      "claim": "To start a refund, contact support with your order number.",
+      "verdict": "SUPPORTED",
+      "ref_index": 4,
+      "why": "The claim repeats s4, giving full coverage with no guard mismatch, unmatched risk token, or dropped condition."
+    },
+    {
+      "claim": "You can request a full refund.",
+      "verdict": "PARTIAL",
+      "ref_index": 0,
+      "why": "Full non-numeric coverage anchors to s0, but support is downgraded because it drops condition: within."
+    },
+    {
+      "claim": "Contact support with your order number to start a refund and get a bonus.",
+      "verdict": "PARTIAL",
+      "ref_index": 4,
+      "why": "Six of seven non-numeric content tokens match s4 and guards pass, but unmatched risk token: bonus blocks support."
+    }
+  ]
+}

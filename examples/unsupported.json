@@ -1,0 +1,13 @@
+{
+  "name": "unsupported",
+  "reference_file": "refund_policy.txt",
+  "answer": "Every order includes a free bonus gift.",
+  "expected": [
+    {
+      "claim": "Every order includes a free bonus gift.",
+      "verdict": "UNSUPPORTED",
+      "ref_index": 4,
+      "why": "Only order overlaps s4, leaving coverage below 0.5; free and bonus are unmatched risk tokens."
+    }
+  ]
+}
